@@ -1,0 +1,372 @@
+{
+  "metadata": {
+    "exportedAt": "2026-03-18T06:33:32.967Z",
+    "componentName": "pc",
+    "totalElements": 19,
+    "nestingDepth": 6,
+    "plugin": "Figma to JSON Exporter"
+  },
+  "designTokens": {
+    "colors": {
+      "color-rgb(17, 24, 39)": "rgb(17, 24, 39)",
+      "color-rgb(255, 223, 32)": "rgb(255, 223, 32)",
+      "color-rgb(0, 0, 0)": "rgb(0, 0, 0)",
+      "color-rgb(255, 255, 255)": "rgb(255, 255, 255)"
+    },
+    "fonts": {
+      "pretendard": {
+        "family": "Pretendard",
+        "sizes": {
+          "size-24": "24px",
+          "size-128": "128px",
+          "size-72": "72px"
+        },
+        "weights": {
+          "weight-700": "700",
+          "weight-900": "900",
+          "weight-500": "500"
+        }
+      }
+    },
+    "spacing": {
+      "padding-top-16": "16px",
+      "padding-right-192": "192px",
+      "padding-bottom-16": "16px",
+      "padding-left-192": "192px",
+      "padding-top-40": "40px",
+      "padding-bottom-40": "40px",
+      "gap-24": "24px",
+      "padding-bottom-24": "24px"
+    },
+    "effects": {}
+  },
+  "structure": {
+    "name": "pc",
+    "type": "FRAME",
+    "size": {
+      "w": 1440,
+      "h": 2094
+    },
+    "styles": {
+      "bg": "rgb(17, 24, 39)",
+      "layout": {
+        "direction": "column",
+        "gap": 0,
+        "align": {
+          "main": "start",
+          "cross": "start"
+        }
+      }
+    },
+    "children": [
+      {
+        "name": "header-fixed",
+        "type": "FRAME",
+        "size": {
+          "w": 1440,
+          "h": 69
+        },
+        "styles": {
+          "layout": {
+            "direction": "column",
+            "gap": 0,
+            "align": {
+              "main": "start",
+              "cross": "start"
+            },
+            "padding": [16, 192, 16, 192]
+          }
+        },
+        "children": [
+          {
+            "name": "group-1",
+            "type": "GROUP",
+            "size": {
+              "w": 1056,
+              "h": 37
+            },
+            "children": [
+              {
+                "name": "h1-text-3xl",
+                "type": "FRAME",
+                "size": {
+                  "w": 1056,
+                  "h": 37
+                },
+                "styles": {
+                  "layout": {
+                    "direction": "row",
+                    "gap": 0,
+                    "align": {
+                      "main": "start",
+                      "cross": "start"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "name": "goflix",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 86,
+                      "h": 36
+                    },
+                    "content": "GOFLIX",
+                    "styles": {
+                      "bg": "rgb(255, 223, 32)",
+                      "text": {
+                        "family": "Pretendard",
+                        "size": 24,
+                        "weight": "700",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "icons",
+                    "type": "INSTANCE",
+                    "size": {
+                      "w": 0,
+                      "h": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "main-bg-black",
+        "type": "FRAME",
+        "size": {
+          "w": 1440,
+          "h": 2025
+        },
+        "styles": {
+          "layout": {
+            "direction": "row",
+            "gap": 0,
+            "align": {
+              "main": "start",
+              "cross": "start"
+            }
+          }
+        },
+        "children": [
+          {
+            "name": "section-bg-black",
+            "type": "FRAME",
+            "size": {
+              "w": 1440,
+              "h": 825
+            },
+            "styles": {
+              "layout": {
+                "direction": "column",
+                "gap": 0,
+                "align": {
+                  "main": "start",
+                  "cross": "start"
+                },
+                "padding": [40, 192, 40, 192]
+              }
+            },
+            "children": [
+              {
+                "name": "div-container",
+                "type": "FRAME",
+                "size": {
+                  "w": 1056,
+                  "h": 745
+                },
+                "styles": {
+                  "layout": {
+                    "direction": "column",
+                    "gap": 24,
+                    "align": {
+                      "main": "start",
+                      "cross": "start"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "name": "section-title",
+                    "type": "INSTANCE",
+                    "size": {
+                      "w": 0,
+                      "h": 0
+                    }
+                  },
+                  {
+                    "name": "div-grid",
+                    "type": "FRAME",
+                    "size": {
+                      "w": 1056,
+                      "h": 613
+                    },
+                    "styles": {
+                      "layout": {
+                        "direction": "row",
+                        "gap": 0,
+                        "align": {
+                          "main": "start",
+                          "cross": "start"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "name": "card",
+                        "type": "INSTANCE",
+                        "size": {
+                          "w": 0,
+                          "h": 0
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "section-relative",
+            "type": "FRAME",
+            "size": {
+              "w": 1440,
+              "h": 1080
+            },
+            "styles": {
+              "layout": {
+                "direction": "column",
+                "gap": 0,
+                "align": {
+                  "main": "center",
+                  "cross": "start"
+                }
+              }
+            },
+            "children": [
+              {
+                "name": "video-mp4",
+                "type": "FRAME",
+                "size": {
+                  "w": 1920,
+                  "h": 1080
+                },
+                "styles": {
+                  "layout": {
+                    "direction": "row",
+                    "gap": 0,
+                    "align": {
+                      "main": "start",
+                      "cross": "start"
+                    }
+                  }
+                }
+              },
+              {
+                "name": "div-absolute",
+                "type": "RECTANGLE",
+                "size": {
+                  "w": 1440,
+                  "h": 1080
+                },
+                "styles": {
+                  "bg": "rgb(0, 0, 0)"
+                }
+              },
+              {
+                "name": "div-relative",
+                "type": "FRAME",
+                "size": {
+                  "w": 1440,
+                  "h": 1080
+                },
+                "styles": {
+                  "layout": {
+                    "direction": "column",
+                    "gap": 0,
+                    "align": {
+                      "main": "center",
+                      "cross": "center"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "name": "h2-text-5xl-margin",
+                    "type": "FRAME",
+                    "size": {
+                      "w": 1024,
+                      "h": 224
+                    },
+                    "styles": {
+                      "layout": {
+                        "direction": "column",
+                        "gap": 0,
+                        "align": {
+                          "main": "center",
+                          "cross": "center"
+                        },
+                        "padding": [0, 0, 24, 0]
+                      }
+                    },
+                    "children": [
+                      {
+                        "name": "goflex",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 510,
+                          "h": 128
+                        },
+                        "content": "GOFLEX",
+                        "styles": {
+                          "bg": "rgb(255, 223, 32)",
+                          "text": {
+                            "family": "Pretendard",
+                            "size": 128,
+                            "weight": "900",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "--------------------",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 1023,
+                          "h": 72
+                        },
+                        "content": "최신 영화와 인기 작품을 만나보세요.",
+                        "styles": {
+                          "bg": "rgb(255, 255, 255)",
+                          "text": {
+                            "family": "Pretendard",
+                            "size": 72,
+                            "weight": "500",
+                            "align": "left"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "components": 0,
+    "instances": 3,
+    "frames": 11,
+    "texts": 3,
+    "hasAutoLayout": true,
+    "hasEffects": false
+  }
+}
